@@ -228,22 +228,8 @@ let en = false
 const tags = list => list.split(',').map(t=>`<span>${t}</span>`).join('')
 $('.tags').innerHTML=tags($('.tags').textContent)
 const dialog=$('dialog')
-const localPreview=location.protocol==='file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname)
-const originals=new Set()
 function projectImage(id){
- return (originals.has(id)?'private-previews/':'projects/')+id+'.png'
-}
-if(localPreview){
- for(const {id} of projects.slice(1)){
-  const photo=new Image()
-  photo.onload=()=>{
-   originals.add(id)
-   document.querySelectorAll(`img[src="projects/${id}.png"],a[href="projects/${id}.png"]`).forEach(el=>{
-    el.setAttribute(el.tagName==='IMG'?'src':'href',projectImage(id))
-   })
-  }
-  photo.src='private-previews/'+id+'.png'
- }
+ return `projects/${id}.png?v=2`
 }
 function render(){
  $('.grid').innerHTML=projects.map(({name,mark,stack,id,vi,en:english})=>{
