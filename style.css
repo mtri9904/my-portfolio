@@ -46,25 +46,37 @@ h2{font-size:clamp(32px,3vw,42px);letter-spacing:-.065em;font-weight:700}
 h2:after{content:".";color:var(--blue)}
 .heading{margin-bottom:32px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:42px 28px}
-.cover{--accent:#305de3;display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:1.79;background:#dce7ff;border-radius:20px;text-align:left;color:var(--ink);container-type:inline-size}
+.cover{--accent:#305de3;display:block;position:relative;overflow:hidden;width:100%;background:#dce7ff;border-radius:20px;text-align:left;color:var(--ink);container-type:inline-size}
 article:nth-child(2) .cover{background:#ffebc8;--accent:#df741a}
 article:nth-child(3) .cover{background:#e8dfff;--accent:#7040cf}
 article:nth-child(4) .cover{background:#d9f1e2;--accent:#18754d}
 .logo,.circle{position:absolute;top:9%;left:6%;gap:10px;font-size:5cqw;letter-spacing:-.055em;font-weight:740}
 .logo svg{background:var(--accent);color:white;border-radius:25%;width:7cqw;height:7cqw;padding:1.25cqw}
 .circle{left:auto;right:5%;border-radius:50%;background:#fffc;width:8cqw;height:8cqw;justify-content:center}
-.screen{position:absolute;left:8%;top:36%;width:84%;height:85%;border-radius:2cqw;background:white;box-shadow:0 6px 30px #25355026;font-size:3cqw;transition:transform .3s}
-.cover:hover .screen{transform:translateY(-4%)}
-.screen small{display:block;color:#c4c8ce;padding:1cqw 2cqw;font-size:1.3cqw;border-bottom:1px solid #eee}
-.screen b{display:block;margin:4cqw}
-.tiles{display:flex;gap:2cqw;margin:4cqw;font-size:2cqw}
-.tiles span{flex:1;border-radius:1cqw;padding:2cqw;background:#f3f5fa}
-.tiles span:first-child{background:var(--accent);color:white}
-.tiles strong{display:block;font-size:4cqw}
-.contract{display:flex;align-items:center;gap:2cqw;font-size:2.3cqw;margin:0 4cqw;padding:1.6cqw 0;border-top:1px solid #eee}
-.contract svg{width:3cqw;height:3cqw;color:var(--accent)}
-.contract em{margin-left:auto;border-radius:2cqw;background:#fff0db;color:#8d4500;padding:.5cqw 2cqw;font-size:2cqw;font-style:normal}
-.contract:nth-of-type(2) em{background:#def6eb;color:#116540}
+.cover{aspect-ratio:1.56}
+.cover img{position:absolute;width:92%;left:4%;bottom:0;border-radius:2cqw 2cqw 0 0;box-shadow:0 6px 28px #25355026;transition:transform .3s}
+.cover:hover img{transform:translateY(-2%)}
+.logo,.circle{top:7%}
+article p{margin:0 0 16px;font-size:16px}
+.more{min-height:44px;margin-top:8px;color:var(--blue);font-weight:600}
+.more:hover{text-decoration:underline}
+figure{margin:24px 0}
+figure img{border:1px solid var(--line);border-radius:10px;cursor:zoom-in}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:#525661;margin-top:9px}
+figcaption a{color:var(--blue)}
+dialog small{color:#545760}
+#details h2{font-size:21px;letter-spacing:-.035em;margin:24px 0 10px}
+#details h2:after{content:none}
+#details ul{padding-left:22px;line-height:1.7;color:#535760;letter-spacing:-.013em;margin:0}
+#details li+li{margin-top:10px}
+#details li strong{display:block;color:var(--ink);margin-bottom:3px}
+#details li::marker{color:var(--blue)}
+#details .outcome{background:#edf2ff;border-left:3px solid var(--blue);padding:18px 22px;margin:24px 0 12px}
+#details .outcome h2{margin-top:0}
+#details .outcome p{margin:0;color:#303d59}
+dialog p{max-width:none;margin:6px 0 18px;font-size:16px}
+dialog form{position:sticky;top:0;z-index:2}
+dialog form button{background:var(--paper);border:1px solid var(--line);border-radius:50%;right:0;top:0}
 h3{font-size:21px;letter-spacing:-.035em;margin:20px 0 14px}
 .tags{gap:7px;flex-wrap:wrap}
 .tags span{border:1px solid var(--line);padding:5px 11px;font-size:14px;border-radius:8px}
@@ -73,7 +85,7 @@ h3{font-size:21px;letter-spacing:-.035em;margin:20px 0 14px}
 .row p{max-width:720px;margin:12px 0}
 #contact a{font-size:clamp(20px,3vw,36px);margin-top:20px}
 footer{font-size:14px}
-dialog{border:0;border-radius:20px;padding:36px;width:min(92%,560px);background:var(--paper);color:inherit}
+dialog{border:0;border-radius:20px;padding:36px;width:min(94%,960px);background:var(--paper);color:inherit}
 dialog:modal,dialog::backdrop{overscroll-behavior:contain}
 dialog::backdrop{background:#12182588;overflow:hidden}
 dialog button{position:absolute;right:10px;top:10px;width:44px;height:44px;justify-content:center;font-size:28px}
