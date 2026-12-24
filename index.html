@@ -8,6 +8,14 @@
 <link rel="icon" href="studio.svg">
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js?v=2750acf"></script>
+<script>
+  if (location.protocol === 'https:' && !['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments) }
+    const analytics = document.createElement('script')
+    analytics.src = '/_vercel/insights/script.js'
+    document.head.appendChild(analytics)
+  }
+</script>
 </head>
 <body id="home">
 <header><div class="wrap bar">
